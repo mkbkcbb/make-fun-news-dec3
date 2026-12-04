@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/mkbkcbb/make-fun-news-dec3/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/mkbkcbb/make-fun-news-dec3/reward.svg)](https://make.fun/bounty/news-image-20261203)
+
 # Sum up 3 December 2026 world news in one image
 
 Entry for the make.fun bounty "Sum up 3 December's world news in one image".
